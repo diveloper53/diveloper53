@@ -1,4 +1,4 @@
-# 🍞 Just a stupid bread that sometimes does cool(❓) things at it's free time
+# 🍞 Just a stupid bread that sometimes does some cool(❓) things at it's free time
 
 - Want to be... a femboy dev 🍥
 - Want to get... money to live 😕
