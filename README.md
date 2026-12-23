@@ -1,17 +1,28 @@
 🍞 Just a stupid bread that sometimes does cool(❓) things at it's free time
 
+
 Want to be... a femboy dev 🍥
+
 Want to get... money to live 😕
+
 Want to make... my own life better 🥶
+
 Want to learn... reverse engineering 🌚
+
 Want to finish... college ♠️
 
+
 Currently studying robotateknic in college 🤪
+
 ![robotateknic meme man](./robotateknic.jpg)
 
+
 PM me in...
+
 👽 Telegram: [@diveloper](https://t.me/@diveloper)
+
 👾 Discord: [@nemonenok](https://discord.com/users/621231159715561512)
+
 P.S. Yup, Nemonenok is yet another one of my identities 😊
 
 <!-- Previous version btw 👇
@@ -36,9 +47,11 @@ Here are some ideas to get you started:
 -->
 
 🍩 Some stats btw:
+
 <a href="https://github.com/stats-organization/github-stats-extended">
   <img height=200 align="center" src="https://github-stats-extended.vercel.app/api?username=diveloper53&theme=midnight-purple" />
 </a>
+
 <a href="https://github.com/stats-organization/github-stats-extended">
   <img height=200 align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=diveloper53&layout=compact&langs_count=8&card_width=320&theme=midnight-purple" />
 </a>
