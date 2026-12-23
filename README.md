@@ -1,28 +1,17 @@
-🍞 Just a stupid bread that sometimes does cool(❓) things at it's free time
+# 🍞 Just a stupid bread that sometimes does cool(❓) things at it's free time
 
-
-Want to be... a femboy dev 🍥
-
-Want to get... money to live 😕
-
-Want to make... my own life better 🥶
-
-Want to learn... reverse engineering 🌚
-
-Want to finish... college ♠️
-
+- Want to be... a femboy dev 🍥
+- Want to get... money to live 😕
+- Want to make... my own life better 🥶
+- Want to learn... reverse engineering 🌚
+- Want to finish... college ♠️
 
 Currently studying robotateknic in college 🤪
-
 ![robotateknic meme man](./robotateknic.jpg)
 
-
 PM me in...
-
-👽 Telegram: [@diveloper](https://t.me/@diveloper)
-
-👾 Discord: [@nemonenok](https://discord.com/users/621231159715561512)
-
+- 👽 Telegram: [@diveloper](https://t.me/@diveloper)
+- 👾 Discord: [@nemonenok](https://discord.com/users/621231159715561512)
 P.S. Yup, Nemonenok is yet another one of my identities 😊
 
 <!-- Previous version btw 👇
