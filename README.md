@@ -8,6 +8,7 @@
 - Also want to... Find more friends 🫠
 
 Currently studying robotateknic in college 🤪
+
 ![robotateknic meme man](./robotateknic.jpg)
 
 PM me in...
