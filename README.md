@@ -1,4 +1,4 @@
-# 🍞 Just a stupid bread that sometimes does some cool(❓) things at it's free time
+# 🍞 Just a stupid bread that sometimes does some cool(❓) things at it's free time | Also check [diveloper53.github.io](https://diveloper53.github.io/)
 
 - Want to be... a femboy dev 🍥
 - Want to get... money to live 😕
