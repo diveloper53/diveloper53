@@ -14,8 +14,7 @@ Currently studying robotateknic in college 🤪
 PM me in...
 - 👽 Telegram: [@diveloper](https://t.me/@diveloper)
 - 👾 Discord: [@nemonenok](https://discord.com/users/621231159715561512)
-
-P.S. Yup, Nemonenok is yet another one of my identities 😊
+(Yup, Nemonenok is yet another one of my identities 😊)
 
 <!-- Previous version btw 👇
 
