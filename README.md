@@ -6,6 +6,8 @@
 - Want to learn... reverse engineering 🌚
 - Want to finish... college ♠️
 
+- Also want to... Find more friends 🫠
+
 Currently studying robotateknic in college 🤪
 ![robotateknic meme man](./robotateknic.jpg)
 
