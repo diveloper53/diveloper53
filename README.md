@@ -5,7 +5,6 @@
 - Want to make... my own life better 🥶
 - Want to learn... reverse engineering 🌚
 - Want to finish... college ♠️
-
 - Also want to... Find more friends 🫠
 
 Currently studying robotateknic in college 🤪
